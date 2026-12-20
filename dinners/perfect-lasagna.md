@@ -4,7 +4,7 @@ Five layers of pasta with a slow-simmered beef, pork and pancetta bolognese and 
 
 *dinner, pasta, lessons in chemistry*
 
-**9 x 13 inch pan**
+**1 pan (9 by 13 inch)**
 
 ---
 

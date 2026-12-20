@@ -4,7 +4,7 @@ Fudgy brownies with oats, flaxseed and brewer's yeast. Pull them on time; underb
 
 *dessert, lactation*
 
-**8-inch pan**
+**1 pan (8 inch square)**
 
 ---
 

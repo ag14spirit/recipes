@@ -4,7 +4,7 @@ Lemony blackberry pie with a lattice or vented top. The filling needs at least a
 
 *dessert, pie, lessons in chemistry*
 
-**1 9-inch pie**
+**1 pie (9 inch)**
 
 ---
 

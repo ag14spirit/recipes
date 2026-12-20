@@ -4,7 +4,7 @@ Cheddar-Gouda cheese balls with sun-dried tomato and herbs, rolled in your pick 
 
 *appetizers, christmas*
 
-**two 12-oz cheese balls**
+**2 cheese balls (12 oz each)**
 
 ---
 

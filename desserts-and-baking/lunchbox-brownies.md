@@ -4,7 +4,7 @@ Fudgy brownies with a peanut butter swirl. From the Apple TV+ Lessons in Chemist
 
 *dessert, brownies, lessons in chemistry*
 
-**8-inch pan**
+**1 pan (8 inch square)**
 
 ---
 
