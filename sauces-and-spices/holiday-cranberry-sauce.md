@@ -1,6 +1,6 @@
 # Holiday Cranberry Sauce
 
-Orange-cinnamon cranberry sauce. Goes with the [Friendsgiving Casserole](https://github.com/ag14spirit/recipes/blob/main/friendsgiving-casserole.md). From Magnolia Table, Volume 2.
+Orange-cinnamon cranberry sauce. Goes with the [Friendsgiving Casserole](https://github.com/ag14spirit/recipes/blob/main/dinners/friendsgiving-casserole.md). From Magnolia Table, Volume 2.
 
 *sauces, sides, thanksgiving, christmas*
 

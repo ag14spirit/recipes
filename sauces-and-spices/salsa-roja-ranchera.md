@@ -1,6 +1,6 @@
 # Salsa Roja Ranchera
 
-Cooked red salsa, perfect for huevos rancheros. See also [Salsa Verde Ranchera](https://github.com/ag14spirit/recipes/blob/main/salsa-verde-ranchera.md).
+Cooked red salsa, perfect for huevos rancheros. See also [Salsa Verde Ranchera](https://github.com/ag14spirit/recipes/blob/main/sauces-and-spices/salsa-verde-ranchera.md).
 
 *sauces, salsa, mexican*
 

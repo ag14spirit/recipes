@@ -1,6 +1,6 @@
 # El Real's Chili con Carne
 
-Houston Tex-Mex chili, best with [Homemade Chili Powder](https://github.com/ag14spirit/recipes/blob/main/homemade-chili-powder.md). Don't skip toasting the cumin. Prep 15 min, cook about 2 1/2 hours.
+Houston Tex-Mex chili, best with [Homemade Chili Powder](https://github.com/ag14spirit/recipes/blob/main/sauces-and-spices/homemade-chili-powder.md). Don't skip toasting the cumin. Prep 15 min, cook about 2 1/2 hours.
 
 *dinner, chili, tex-mex*
 

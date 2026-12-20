@@ -1,6 +1,6 @@
 # Classic Sausage Gravy
 
-For biscuits and gravy, with [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/jojos-biscuits.md).
+For biscuits and gravy, with [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/desserts-and-baking/jojos-biscuits.md).
 
 *breakfast, sauces, southern*
 

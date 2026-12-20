@@ -1,6 +1,6 @@
 # Cheese Dip
 
-Smooth cheddar-Gouda dip with a little smoke and heat. Made for the [Soft Pretzels](https://github.com/ag14spirit/recipes/blob/main/soft-pretzels.md). From Magnolia Table, Volume 2.
+Smooth cheddar-Gouda dip with a little smoke and heat. Made for the [Soft Pretzels](https://github.com/ag14spirit/recipes/blob/main/appetizers-and-snacks/soft-pretzels.md). From Magnolia Table, Volume 2.
 
 *appetizers, dips*
 

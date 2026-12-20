@@ -1,6 +1,6 @@
 # Soft Pretzels with Cheese Dip
 
-Homemade baking-soda-dipped soft pretzels with flaky salt, served with [Cheese Dip](https://github.com/ag14spirit/recipes/blob/main/cheese-dip.md). For cinnamon sugar pretzels, skip the salt and dip the buttered pretzels in 1 cup sugar mixed with 3 tablespoons cinnamon. From Magnolia Table, Volume 2.
+Homemade baking-soda-dipped soft pretzels with flaky salt, served with [Cheese Dip](https://github.com/ag14spirit/recipes/blob/main/appetizers-and-snacks/cheese-dip.md). For cinnamon sugar pretzels, skip the salt and dip the buttered pretzels in 1 cup sugar mixed with 3 tablespoons cinnamon. From Magnolia Table, Volume 2.
 
 *appetizers, snacks, baking*
 

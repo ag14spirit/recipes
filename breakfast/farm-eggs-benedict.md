@@ -1,6 +1,6 @@
 # Farm Eggs Benedict
 
-Biscuit-based eggs Benedict with thick peppered bacon, as served at Magnolia Table in Waco. Uses [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/jojos-biscuits.md).
+Biscuit-based eggs Benedict with thick peppered bacon, as served at Magnolia Table in Waco. Uses [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/desserts-and-baking/jojos-biscuits.md).
 
 *breakfast*
 

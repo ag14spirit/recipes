@@ -1,6 +1,6 @@
 # Buttered Walnuts or Pecans
 
-Sweet, lightly spicy candied nuts for salads like the [Layered Arugula Salad](https://github.com/ag14spirit/recipes/blob/main/layered-arugula-salad.md). From the Magnolia Table Cookbook.
+Sweet, lightly spicy candied nuts for salads like the [Layered Arugula Salad](https://github.com/ag14spirit/recipes/blob/main/sides-and-salads/layered-arugula-salad.md). From the Magnolia Table Cookbook.
 
 *snacks, basics*
 

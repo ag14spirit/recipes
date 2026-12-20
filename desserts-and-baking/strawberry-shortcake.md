@@ -1,6 +1,6 @@
 # Strawberry Shortcake
 
-Sugared strawberries and whipped cream on [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/jojos-biscuits.md), with [Homemade Whipped Cream](https://github.com/ag14spirit/recipes/blob/main/whipped-cream.md). From the Magnolia Table Cookbook.
+Sugared strawberries and whipped cream on [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/desserts-and-baking/jojos-biscuits.md), with [Homemade Whipped Cream](https://github.com/ag14spirit/recipes/blob/main/desserts-and-baking/whipped-cream.md). From the Magnolia Table Cookbook.
 
 *dessert*
 

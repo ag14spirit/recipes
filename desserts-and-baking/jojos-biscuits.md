@@ -1,6 +1,6 @@
 # Jojo's Biscuits
 
-Tall buttermilk biscuits, as served at Magnolia Table in Waco. Serve with jam, [Classic Sausage Gravy](https://github.com/ag14spirit/recipes/blob/main/sausage-gravy.md) or the [Butter Flight](https://github.com/ag14spirit/recipes/blob/main/butter-flight.md). From the Magnolia Table Cookbook.
+Tall buttermilk biscuits, as served at Magnolia Table in Waco. Serve with jam, [Classic Sausage Gravy](https://github.com/ag14spirit/recipes/blob/main/breakfast/sausage-gravy.md) or the [Butter Flight](https://github.com/ag14spirit/recipes/blob/main/breakfast/butter-flight.md). From the Magnolia Table Cookbook.
 
 *baking, bread, breakfast, southern*
 

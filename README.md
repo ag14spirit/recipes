@@ -4,6 +4,11 @@ Family recipes in [RecipeMD](https://recipemd.org/specification.html) format, pu
 
 One recipe per `.md` file (lowercase, hyphenated name, e.g. `chicken-tortilla-soup.md`). This README is skipped by the site.
 
+Recipes are sorted into folders: `dinners`, `breakfast`, `sides-and-salads`, `appetizers-and-snacks`, `sauces-and-spices`, `desserts-and-baking` and `drinks` (with `drinks/department-of-magic`). Folders only tidy GitHub; the site shows one list, filtered by tags.
+
+- Moving a file changes its page address on the site, and breaks any recipe that links to it by its old path.
+- Don't put a `README.md` or any other non-recipe `.md` file inside a folder: the site lists it as a recipe.
+
 ## Format
 
 ```markdown

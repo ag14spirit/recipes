@@ -1,6 +1,6 @@
 # Friendsgiving Casserole
 
-Creamy chicken under buttery toasted bread, like a chicken-and-stuffing bake. Serve with [Holiday Cranberry Sauce](https://github.com/ag14spirit/recipes/blob/main/holiday-cranberry-sauce.md). From Magnolia Table, Volume 2.
+Creamy chicken under buttery toasted bread, like a chicken-and-stuffing bake. Serve with [Holiday Cranberry Sauce](https://github.com/ag14spirit/recipes/blob/main/sauces-and-spices/holiday-cranberry-sauce.md). From Magnolia Table, Volume 2.
 
 *dinner, chicken, casserole, thanksgiving*
 

@@ -1,6 +1,6 @@
 # Butter Flight
 
-Three whipped butters: strawberry, lemon and pumpkin. Great on [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/jojos-biscuits.md). From the Magnolia Table Cookbook.
+Three whipped butters: strawberry, lemon and pumpkin. Great on [Jojo's Biscuits](https://github.com/ag14spirit/recipes/blob/main/desserts-and-baking/jojos-biscuits.md). From the Magnolia Table Cookbook.
 
 *spreads, breakfast*
 

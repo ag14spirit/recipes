@@ -1,6 +1,6 @@
 # Swedish Mulled Wine (Glögg)
 
-Hot spiced wine for December gatherings. Serve with [Pepparkakor](https://github.com/ag14spirit/recipes/blob/main/pepparkakor.md). For a nonalcoholic version, use black currant cordial as the base. Needs at least 4 hours to soak.
+Hot spiced wine for December gatherings. Serve with [Pepparkakor](https://github.com/ag14spirit/recipes/blob/main/desserts-and-baking/pepparkakor.md). For a nonalcoholic version, use black currant cordial as the base. Needs at least 4 hours to soak.
 
 *beverages, hot drinks, christmas, swedish*
 

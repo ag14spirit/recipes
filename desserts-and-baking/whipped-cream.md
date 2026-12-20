@@ -1,6 +1,6 @@
 # Homemade Whipped Cream
 
-For [Strawberry Shortcake](https://github.com/ag14spirit/recipes/blob/main/strawberry-shortcake.md) and anything else that needs it. From the Magnolia Table Cookbook.
+For [Strawberry Shortcake](https://github.com/ag14spirit/recipes/blob/main/desserts-and-baking/strawberry-shortcake.md) and anything else that needs it. From the Magnolia Table Cookbook.
 
 *dessert, basics*
 

@@ -1,6 +1,6 @@
 # Layered Arugula Salad with Pear Vinaigrette
 
-Arugula, pear, pomegranate, [Buttered Walnuts](https://github.com/ag14spirit/recipes/blob/main/buttered-walnuts.md) and blue cheese layered in a glass bowl. Dried cranberries can stand in for pomegranate. From the Magnolia Table Cookbook.
+Arugula, pear, pomegranate, [Buttered Walnuts](https://github.com/ag14spirit/recipes/blob/main/appetizers-and-snacks/buttered-walnuts.md) and blue cheese layered in a glass bowl. Dried cranberries can stand in for pomegranate. From the Magnolia Table Cookbook.
 
 *salads, sides, thanksgiving, christmas*
 

@@ -1,6 +1,6 @@
 # Homemade Chili Powder
 
-Toasted and ground at home, for [El Real's Chili con Carne](https://github.com/ag14spirit/recipes/blob/main/el-reals-chili-con-carne.md). Any mix of dried chiles works. Prep 5 min, cook 10 min.
+Toasted and ground at home, for [El Real's Chili con Carne](https://github.com/ag14spirit/recipes/blob/main/dinners/el-reals-chili-con-carne.md). Any mix of dried chiles works. Prep 5 min, cook 10 min.
 
 *spice blends, tex-mex*
 
