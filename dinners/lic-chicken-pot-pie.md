@@ -4,7 +4,7 @@ Double-crust chicken pot pie with carrot, celery, a touch of turmeric and fresh 
 
 *dinner, chicken, pie, lessons in chemistry*
 
-**1 pie (deep 9 or 10 inch dish)**
+**1 pie**
 
 ---
 
