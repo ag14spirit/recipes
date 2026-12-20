@@ -10,6 +10,10 @@ jobs:
   dispatch:
     runs-on: ubuntu-latest
     steps:
+      # GitHub's raw file server caches files for up to 5 minutes, so wait
+      # before rebuilding or the site can pick up the old version of an edit.
+      - name: Wait for GitHub's raw file cache to refresh
+        run: sleep 310
       - name: Send repository_dispatch event to recipe-web
         uses: peter-evans/repository-dispatch@v3
         with:

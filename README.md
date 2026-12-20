@@ -41,4 +41,4 @@ One-line description.
 - Ingredients sit between the two `---` lines. The amount goes in italics before the ingredient. `##` headings group ingredients.
 - Instructions go after the second `---`.
 
-The site rebuilds automatically a few minutes after any change to this repo (and every 3 days as a fallback).
+The site rebuilds automatically about 10 minutes after any change to this repo (and every 3 days as a fallback).
